@@ -15,16 +15,17 @@
 |:---:|:---:|
 |Samsung Galaxy Note8|Lineage OS 22.2|
 
-***- Probably compatible table:***
-|Device|Tested-on|
-|---|:---:|
-|Samsung Galaxy S8|No|
-|Samsung Galaxy S8+|No|
-|Samsung Galaxy Note8|Yes|
-|Samsung Galaxy S9|No|
-|Samsung Galaxy S9+|No|
-|Samsung Galaxy Note9|No|
-|Google Pixel 3 XL|No|
+***- Compatible table:***
+|Device|
+|---|
+|Samsung Galaxy S8|
+|Samsung Galaxy S8+|
+|Samsung Galaxy S8 Active|
+|Samsung Galaxy Note8|
+|Samsung Galaxy S9|
+|Samsung Galaxy S9+|
+|Samsung Galaxy Note9|
+|Google Pixel 3 XL|
 
 ***- Download table:***
 |Value|Link|Note|
