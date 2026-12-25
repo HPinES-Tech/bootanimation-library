@@ -9,7 +9,7 @@ Note: Some were created by me, or extracted from custom ROMs.
 |Name|Preview|
 |:---:|:---:|
 |Bad Lineage Style 1||
-|**Boot Animation is currently under maintenance**|[**More Details**]()|
+|**Boot Animation is currently under maintenance**|[**More Details**](https://github.com/HPinES-Tech/bootanimation-library/blob/main/resources/bad-lineage-style-1-2960x1440/full-view.md)|
 
 <!--
 |Bad Lineage Style 1|*Preview:*|
