@@ -77,8 +77,8 @@
 ***- Download table:***
 |Value|Link|Status|Note|
 |:---:|:---:|:---:|---|
-|Normal|[bootanimation.zip](https://github.com/HPinES-Tech/bootanimation-library/raw/refs/heads/main/resources/femme-soule-style-1-1440x3200/bootanimation.zip)|Opening|not a flashable zip
-|Flashable|flashable.zip|Undone|flash via custom recovery|
-|Magisk|magisk-flashable.zip|Undone|flash via magisk|
+|Normal|[bootanimation.zip](https://github.com/HPinES-Tech/bootanimation-library/releases/download/boot_animation_archive/bootanimation.zip)|Opening|Non-Flashable|
+|Flashable|flashable.zip|Undone|Custom Recovery Flashable|
+|Magisk|magisk-module.zip|Undone|Magisk Flashable Module|
 
 ***Or see for a installation guide [here.](https://github.com/HPinES-Tech/bootanimation-library/blob/main/resources/guide.md)***
