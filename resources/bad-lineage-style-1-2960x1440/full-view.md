@@ -1,17 +1,17 @@
-# Bad Lineage Style 1 (2960x1440)
+# Bad Lineage Style 1 (1440x2960)
 - The boot animation is currently undergoing maintenance due to a discrepancy between the resources and the desc.txt file.
 - We will get this done as quickly as possible. Thank you!
 
 <!--
 |*Preview:*|
 |:---:|
-|![Preview](https://github.com/HPinES-Tech/imageresources/blob/main/bootanimation-library/bad-lineage-style-1-2960x1440.gif)|
+|![Preview](https://github.com/HPinES-Tech/imageresources/blob/main/bootanimation-library/bad-lineage-style-1-1440x2960.gif)|
 
 ***- Info table:***
 |Value|Info|
 |---|---|
 |Name|Bad Lineage Style 1|
-|Resolution|2960x1440|
+|Resolution|1440x2960|
 |Made/Remake by|Bcidanthevo|
 
 ***- Tested-on table:***
@@ -34,7 +34,7 @@
 ***- Download table:***
 |Value|Link|Status|Note|
 |:---:|:---:|:---:|---|
-|Normal|[bootanimation.zip](https://github.com/HPinES-Tech/bootanimation-library/raw/refs/heads/main/resources/bad-lineage-style-1-2960x1440/bootanimation.zip)|Opening|not a flashable zip
+|Normal|[bootanimation.zip](https://github.com/HPinES-Tech/bootanimation-library/raw/refs/heads/main/resources/bad-lineage-style-1-1440x2960/bootanimation.zip)|Opening|not a flashable zip
 |Flashable|flashable.zip|Undone|flash via custom recovery|
 |Magisk|magisk-flashable.zip|Undone|flash via magisk|
 
