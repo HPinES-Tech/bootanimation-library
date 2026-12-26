@@ -30,6 +30,7 @@
 |Samsung Galaxy S9+|
 |Samsung Galaxy Note9|
 |Google Pixel 3 XL|
+|Nokia 9 PureView|
 
 ***- Download table:***
 |Value|Link|Status|Note|
