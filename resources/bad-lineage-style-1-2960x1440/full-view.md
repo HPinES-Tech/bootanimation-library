@@ -32,11 +32,11 @@
 |Google Pixel 3 XL|
 
 ***- Download table:***
-|Value|Link|Note|
-|:---:|:---:|---|
-|Normal|[bootanimation.zip](https://github.com/HPinES-Tech/bootanimation-library/raw/refs/heads/main/resources/bad-lineage-style-1-2960x1440/bootanimation.zip)| not a flashable zip
-|Flashable|[flashable.zip]()|flash via custom recovery|
-|Magisk|[magisk-flashable.zip]()|flash via magisk|
+|Value|Link|Status|Note|
+|:---:|:---:|:---:|---|
+|Normal|[bootanimation.zip](https://github.com/HPinES-Tech/bootanimation-library/raw/refs/heads/main/resources/bad-lineage-style-1-2960x1440/bootanimation.zip)|Opening|not a flashable zip
+|Flashable|flashable.zip|Undone|flash via custom recovery|
+|Magisk|magisk-flashable.zip|Undone|flash via magisk|
 
 ***Or see for a installation guide [here.](https://github.com/HPinES-Tech/bootanimation-library/blob/main/resources/guide.md)***
 -->
